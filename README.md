@@ -26,11 +26,13 @@ the wetware that designed them.
   Tableau. [Tableau Public →](https://public.tableau.com/views/WhichRegionsLedGlobalEconomicGrowthfrom2000to2020andDidRisingProsperityTranslateintoGreaterSchoolEnrollment/WhichRegionsLedGlobalEconomicGrowthfrom2000to2020andDidRisingProsperityTranslateintoGreaterSchoolEnrollment?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - **Yelp rating predictor** — hybrid LightGBM + Matrix Factorization model
 - Way back: an Android app that turned any phone camera into a secure IP camera, before connecting your phone to your laptop was a one-click thing lol
+- **ClaimLens** — a Chrome extension that reads a YouTube video's transcript, pulls out its main claims, and hunts for reliable evidence (like research papers) on both sides. It shows the source text, or says honestly when nothing was found. No verdicts, just receipts 🔎 [Chrome Web Store link →](https://chromewebstore.google.com/detail/claimlens-%E2%80%94-video-claim-e/oobojhccjabieffemlecpnokljlhmejp?utm_campaign=pmaxusfood&utm_content=ad2&utm_medium=ga&utm_source=bgads1)
+- **Accessibility evaluation of USCIS.gov** — walked three real user journeys with WAVE and axe automated checks, VoiceOver screen-reader testing, heuristic evaluation, and WCAG criteria, then documented the barriers and proposed fixes. Now turning it into a poster with my instructor 📝
 <!-- PROJECTS:END -->
 
 ## 🛠️ Toolbox
 
-`Python` `R` `SQL` `MATLAB` `scikit-learn` `PyTorch` `PyQt` `D3.js` `Tableau` `LightGBM` `SVM` `clustering` `mixed-effects models` `signal processing` `fMRI` `EEG`
+`Python` `R` `SQL` `MATLAB` `scikit-learn` `PyTorch` `PyQt` `D3.js` `Tableau` `LightGBM` `SVM` `clustering` `mixed-effects models` `signal processing` `fMRI` `EEG` `UX research` `accessibility testing (WCAG, WAVE, axe, VoiceOver)` `Chrome extensions`
 
 ## 🎹 After hours
 
